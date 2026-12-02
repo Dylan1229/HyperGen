@@ -1,0 +1,2 @@
+- `paper/`: the measurements behind the paper's tables and figures ([README](paper/README.md)).
+- `ae/` (created by the runners, git-ignored): your measurements, same layout and columns.
