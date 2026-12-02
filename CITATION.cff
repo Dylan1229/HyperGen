@@ -48,10 +48,14 @@ authors:
     given-names: "Yuke"
     affiliation: "Rice University"
 preferred-citation:
-  type: conference-paper
-  title: "HyperGen: Empowering Ultra-high-resolution Video Generation Framework with Sketch-Tile Collaboration"
-  collection-title: "Proceedings of the 32nd ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming (PPoPP '27)"
-  year: 2027
+  type: article
+  title: "SuperGen: An Efficient Ultra-high-resolution Video Generation System with Sketching and Tiling"
+  year: 2025
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2508.17756"
+  url: "https://arxiv.org/abs/2508.17756"
   authors:
     - family-names: "Ye"
       given-names: "Fanjiang"

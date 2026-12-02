@@ -141,19 +141,9 @@ docs/REUSE.md    adapting HyperGen to new inputs, settings and models
 
 ## Citation
 
-```bibtex
-@inproceedings{ye2027hypergen,
-  title     = {HyperGen: Empowering Ultra-high-resolution Video Generation
-               Framework with Sketch-Tile Collaboration},
-  author    = {Ye, Fanjiang and Zhao, Zepeng and Mu, Yi and Shen, Jucheng and
-               Li, Renjie and Wang, Kaijian and Agarwal, Saurabh and Lee, Myungjin and
-               Cao, Triston and Akella, Aditya and Krishnamurthy, Arvind and
-               Ng, T. S. Eugene and Tu, Zhengzhong and Wang, Yuke},
-  booktitle = {Proceedings of the 32nd ACM SIGPLAN Annual Symposium on
-               Principles and Practice of Parallel Programming (PPoPP '27)},
-  year      = {2027}
-}
+Please cite the arXiv preprint of this work (titled *SuperGen*) for now:
 
+```bibtex
 @misc{ye2025supergen,
   title         = {SuperGen: An Efficient Ultra-high-resolution Video Generation
                    System with Sketching and Tiling},
